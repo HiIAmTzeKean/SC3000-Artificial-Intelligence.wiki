@@ -8,7 +8,7 @@ date: 02--Jan--2023
 
 - Syntax
     - Configurations of a well formed sentence
-- Semantics
+- [[Semantic|Semantics]]
     - Meaning/[[Interpretation]] of each sentence
 
 These forms the [[Logic]] of the [[Agent]].

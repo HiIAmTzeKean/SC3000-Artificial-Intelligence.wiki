@@ -10,11 +10,9 @@ $$\frac{prerequisite:justification}{conclusion}$$
     - All justifications are consistent
         - KB does not entail $\lnot beta(x)$
     - Conclusion is true
-
 ## Semantics
 - $\Delta$ is set of default rules
 - $\Phi$ set of facts
-
 ## Default theory
 - Closed world assumption
     - What is not known to be true is assumed false
@@ -38,7 +36,7 @@ $$\frac{prerequisite:justification}{conclusion}$$
 ## Nixon diamond
 > Default rules applied in different order can result in different extensions
 
-- Skeptical
+- Sceptical
     - Formula is entailed by default theory if it is entailed by all extensions
 - Credulous
     - Formula is entailed if it is entailed by at least one of its extensions
@@ -46,4 +44,4 @@ $$\frac{prerequisite:justification}{conclusion}$$
 ## Makinson approach
 - Each 
 ---
-Links: 
+Links: [[Semantic]] - [[Logic]] - [[NTU Vault/Machine Learning/Inference|Inference]]

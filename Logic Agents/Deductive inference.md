@@ -8,4 +8,4 @@ date: 08--Mar--2023
 Given a rule, and condition. Makes uses of [[Modus ponens]] to infer consequent. Always produces [[Sound]] [[Logic]].
 
 ---
-Links: 
+Links: [[Inference]]

@@ -5,8 +5,8 @@ date: 02--Jan--2023
 
 # Logic
 
-Logic = Representation + Interference
-Representation = Syntax + Semantics
+Logic = [[Representation]] + [[NTU Vault/Machine Learning/Inference|Inference]]
+Representation = [[Syntax]] + [[Semantic]]
 
 Mechanical reasoning
 - Uses if and then construct to formulate semantics
