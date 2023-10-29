@@ -1,5 +1,9 @@
 ---
-tags: 🌱
+tags:
+  - 🌱
+  - AI
+  - ComputerScience
+  - MDP
 date: 20--Feb--2023
 ---
 

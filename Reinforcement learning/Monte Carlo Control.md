@@ -1,5 +1,8 @@
 ---
-tags: 🌱
+tags:
+  - 🌱
+  - AI
+  - ComputerScience 
 date: 24--Apr--2023
 ---
 

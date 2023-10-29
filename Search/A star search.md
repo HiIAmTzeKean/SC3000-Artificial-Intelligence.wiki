@@ -1,6 +1,11 @@
 ---
-tags: 🌱
+tags:
+  - 🌱
+  - AI
+  - ComputerScience
+  - Search
 date: 18--Apr--2023
+modified: 22--Oct--2023
 ---
 
 # A star search

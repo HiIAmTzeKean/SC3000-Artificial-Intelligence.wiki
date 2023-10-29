@@ -1,5 +1,8 @@
 ---
-tags: 🌱
+tags:
+  - 🌱
+  - AI
+  - ComputerScience 
 alias: KBS
 date: 02--Jan--2023
 ---

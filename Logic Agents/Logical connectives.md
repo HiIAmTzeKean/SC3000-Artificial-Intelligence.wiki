@@ -1,6 +1,10 @@
 ---
-tags: 🌱, TODO
+tags:
+  - 🌱
+  - AI
+  - ComputerScience
 date: 13--Mar--2023
+modified: 29--Oct--2023
 ---
 
 # Logical connectives
